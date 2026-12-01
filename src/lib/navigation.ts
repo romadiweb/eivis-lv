@@ -34,33 +34,6 @@ export const mainNavigation: NavGroup[] = [
     ],
   },
   {
-    title: "Moduļi",
-    href: "/moduli",
-    items: [
-      { title: "Studentu pārvaldība", href: "/moduli/studentu-parvaldiba" },
-      {
-        title: "Žurnāls un mācību process",
-        href: "/moduli/zurnals-un-macibu-process",
-      },
-      {
-        title: "Sekmes un pārbaudes darbi",
-        href: "/moduli/sekmes-un-parbaudes-darbi",
-      },
-      {
-        title: "Apmeklējums un kavējumi",
-        href: "/moduli/apmeklejums-un-kavejumi",
-      },
-      { title: "Dokumenti", href: "/moduli/dokumenti" },
-      { title: "Finanses", href: "/moduli/finanses" },
-      {
-        title: "Saziņa un paziņojumi",
-        href: "/moduli/sazina-un-pazinojumi",
-      },
-      { title: "Kursi", href: "/moduli/kursi" },
-      { title: "Kopmītnes un telpas", href: "/moduli/kopmitnes-un-telpas" },
-    ],
-  },
-  {
     title: "Resursi",
     href: "/resursi",
     items: [

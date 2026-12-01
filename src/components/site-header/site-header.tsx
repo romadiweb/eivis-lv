@@ -197,7 +197,7 @@ export function SiteHeader() {
           {mainNavigation.map((group) => {
             const expanded = mobileGroup === group.title;
             return (
-              <div className="site-header__mobile-group" key={group.title}>
+              <div className="site-header__mobile-group" data-current={pathname === group.href || pathname.startsWith(`${group.href}/`)} key={group.title}>
                 {group.items?.length ? (
                   <button
                     type="button"
@@ -217,9 +217,9 @@ export function SiteHeader() {
                     className="site-header__mobile-submenu"
                     hidden={!expanded}
                   >
-                    <Link href={group.href} onClick={closeMobileMenu}>Skatīt sadaļu</Link>
+                    <Link href={group.href} aria-current={pathname === group.href ? "page" : undefined} onClick={closeMobileMenu}>Skatīt sadaļu</Link>
                     {group.items.map((item) => (
-                      <Link href={item.href} key={item.href} onClick={closeMobileMenu}>
+                      <Link href={item.href} key={item.href} aria-current={pathname === item.href ? "page" : undefined} onClick={closeMobileMenu}>
                         {item.title}
                       </Link>
                     ))}
@@ -255,6 +255,7 @@ export function SiteHeader() {
                 <Link
                   className="site-header__dropdown-link"
                   href={item.href}
+                  aria-current={pathname === item.href ? "page" : undefined}
                   key={item.href}
                   onClick={closeDesktopMenu}
                   role="menuitem"
