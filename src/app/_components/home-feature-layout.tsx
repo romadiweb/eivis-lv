@@ -3,14 +3,14 @@ import Image, { type StaticImageData } from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
 import admissionsImage from "../../../public/eivis-admissions-workflow.png";
-import adminPhone from "../../../public/eivis-admin-phone.png";
-import dashboardImage from "../../../public/eivis-dashboard-showcase.png";
 import { PlatformSteps } from "./platform-steps";
 import { IntegrationsCard } from "./integrations-card";
 import { AnalyticsCard, UpdateCard, WorkflowCard } from "./update-card";
 import { FormatWheel } from "./format-wheel";
 import { MetallicLogo } from "./metallic-logo";
 import { DeviceFeatureCard } from "./device-feature-card";
+import { EivisMultiDeviceShowcase } from "./eivis-multi-device-showcase";
+import { EivisMobileBentoVisual } from "./eivis-mobile-bento-visual";
 
 function WideFeatureCard({ title, description, href, label, image, alt }: {
   title: ReactNode;
@@ -51,11 +51,7 @@ export function HomeFeatureLayout() {
         <IntegrationsCard />
         <FormatWheel />
         <article className="home-feature-layout__block home-feature-layout__screen">
-          <Image
-            src={adminPhone}
-            alt="EIVIS administrācijas darba vide tālrunī"
-            sizes="(max-width: 600px) 44vw, (max-width: 1328px) 28vw, 330px"
-          />
+          <EivisMobileBentoVisual />
           <h2 className="mosaic-card-title">Viena sistēma.<br />Jebkurā ekrānā.</h2>
         </article>
       </div>
@@ -75,14 +71,7 @@ export function HomeFeatureLayout() {
           <DeviceFeatureCard />
           <UpdateCard />
         </div>
-        <WideFeatureCard
-          title={<>Svarīgais vienmēr<br />sasniedzams.</>}
-          description="Vienota informācija dažādās darba vidēs — no personīgā tālruņa līdz organizācijas digitālajiem ekrāniem."
-          href="/produkts/parskats"
-          label="Iepazīt platformu"
-          image={dashboardImage}
-          alt="EIVIS pārskati datorā, tālrunī un organizācijas informācijas ekrānā"
-        />
+        <EivisMultiDeviceShowcase />
         <div className="home-feature-layout__card-pair home-feature-layout__card-pair--screenshots">
           <WorkflowCard />
           <AnalyticsCard />
