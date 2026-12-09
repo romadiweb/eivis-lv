@@ -33,7 +33,7 @@ export default function Page() {
           EIVIS funkcionalitāte nav ierobežota ar vienu standarta risinājumu.
           Pastāstiet par saviem procesiem un vajadzībām — izvērtēsim, kā tos īstenot.
         </p>
-        <Link href="/kontakti" className="pill-button pill-button--primary">
+        <Link scroll={false} href="/kontakti#contact-form" className="pill-button pill-button--primary">
           Pieteikt EIVIS demonstrāciju
         </Link>
       </section>

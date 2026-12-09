@@ -17,7 +17,7 @@ export default function Page() {
         <Image src="/eivis-logo-icon-black.svg" alt="" width={50} height={41} unoptimized />
         <h1 id="integrations-title">Savienojiet visu vienotā darba vidē.</h1>
         <p>EIVIS pielāgojas jūsu iestādē jau izmantotajām sistēmām. No gatavām integrācijām līdz individuāli izstrādātiem savienojumiem — iespējas neierobežo iepriekš noteikts pakalpojumu saraksts.</p>
-        <Link href="/kontakti#contact-form" className="pill-button integration-page__contact">Pārrunāt integrāciju</Link>
+        <Link scroll={false} href="/kontakti#contact-form" className="pill-button integration-page__contact">Pārrunāt integrāciju</Link>
       </section>
       <div className="integration-page__features">
         <IntegrationFeature
@@ -44,7 +44,7 @@ export default function Page() {
       />
       <section className="product-cta" aria-labelledby="integration-cta-title">
         <h2 id="integration-cta-title">Savienojiet savas sistēmas vienotā darba vidē</h2>
-        <Link href="/kontakti#contact-form" className="pill-button pill-button--primary">
+        <Link scroll={false} href="/kontakti#contact-form" className="pill-button pill-button--primary">
           Pārrunāt integrāciju
         </Link>
       </section>

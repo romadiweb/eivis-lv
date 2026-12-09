@@ -56,7 +56,7 @@ export default function Page() {
         <p className="teacher-page__eyebrow">EIVIS pasniedzējiem</p>
         <h2 id="teacher-cta-title">Mazāk laika organizēšanai. Vairāk — mācīšanai.</h2>
         <p>Uzziniet, kā EIVIS var pielāgot pārbaudes darbu plānošanu, testēšanu, nodarbību žurnālu un konsultāciju procesus jūsu iestādes vajadzībām.</p>
-        <Link href="/kontakti#contact-form" className="pill-button pill-button--primary">Pārrunāt savas vajadzības</Link>
+        <Link scroll={false} href="/kontakti#contact-form" className="pill-button pill-button--primary">Pārrunāt savas vajadzības</Link>
       </section>
     </main>
   );

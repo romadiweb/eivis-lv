@@ -174,9 +174,9 @@ export function SiteHeader() {
           ))}
         </nav>
 
-        <Link
+        <Link scroll={false}
           className="site-header__cta"
-          href="/kontakti"
+          href="/kontakti#contact-form"
           onFocus={() => setActiveTitle("")}
           onMouseEnter={() => {
             cancelMenuClose();
@@ -229,7 +229,7 @@ export function SiteHeader() {
             );
           })}
         </nav>
-        <Link className="site-header__mobile-cta" href="/kontakti" onClick={closeMobileMenu}>
+        <Link scroll={false} className="site-header__mobile-cta" href="/kontakti#contact-form" onClick={closeMobileMenu}>
           Pieteikt demonstrāciju
         </Link>
       </div>

@@ -28,7 +28,7 @@ export function SolutionEditorialHero({
         <h1 id="solution-editorial-hero-title">{title}</h1>
         <p>{description}</p>
         <div className="solution-editorial-hero__actions">
-          <Link href="/kontakti#contact-form" className="pill-button pill-button--primary">
+          <Link scroll={false} href="/kontakti#contact-form" className="pill-button pill-button--primary">
             Pieteikt demonstrāciju
             <ArrowRight size={15} aria-hidden="true" />
           </Link>

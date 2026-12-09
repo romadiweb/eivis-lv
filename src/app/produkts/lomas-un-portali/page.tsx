@@ -25,7 +25,7 @@ export default function Page() {
       <section className="product-cta" aria-labelledby="portals-cta-title">
         <h2 id="portals-cta-title">Jūsu iestāde ir unikāla.<br />Tādai jābūt arī darba videi.</h2>
         <p>Veidosim EIVIS darba vides, kas atbilst jūsu iestādes struktūrai, amatiem un ikdienas procesiem — ar katram lietotājam nepieciešamajām funkcijām vienuviet.</p>
-        <Link href="/kontakti#contact-form" className="pill-button pill-button--primary">Pieteikt EIVIS demonstrāciju</Link>
+        <Link scroll={false} href="/kontakti#contact-form" className="pill-button pill-button--primary">Pieteikt EIVIS demonstrāciju</Link>
       </section>
     </PageShell>
   );

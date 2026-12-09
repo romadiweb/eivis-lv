@@ -1,3 +1,4 @@
+import { ContactFormScroll } from "./contact-form-scroll";
 import Image from "next/image";
 import { pageContent } from "@/lib/page-content";
 import paperPlane from "../../../../public/contact-paper-plane.png";
@@ -10,16 +11,16 @@ import "./contact-page.css";
 export function ContactPage() {
   return (
     <main className="contact-page__page">
+      <ContactFormScroll />
       <section className="contact-page__hero" aria-labelledby="contact-title">
         <span className="contact-page__label">{pageContent.kontakti.title}</span>
         <h1 id="contact-title">Labākie risinājumi<br />sākas ar sarunu.</h1>
         <p>Pastāstiet par savas organizācijas vajadzībām. Kopā noskaidrosim, kā EIVIS var vienkāršot ikdienas darbu un savienot svarīgākos procesus.</p>
         <div className="contact-page__actions">
-          <a href="#contact-form" className="contact-page__primary">Pieteikt demonstrāciju</a>
-          <a href="#contact-form" className="contact-page__secondary">Nosūtīt ziņu</a>
+          <a href="#contact-form" className="pill-button pill-button--primary">Sazināties ar EIVIS</a>
         </div>
       </section>
-      <section id="contact-form" className="contact-page__form-section" aria-labelledby="contact-form-title">
+      <section tabIndex={-1} id="contact-form" className="contact-page__form-section" aria-labelledby="contact-form-title">
         <form className="contact-page__form" aria-labelledby="contact-form-title">
           <h2 id="contact-form-title">Par ko vēlaties sazināties?</h2>
           <label className="contact-page__full-field">

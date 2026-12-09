@@ -21,12 +21,12 @@ export default function FaqPage() {
     <section className="faq-contact" aria-labelledby="faq-contact-title">
       <h2 id="faq-contact-title">Neatradāt atbildi uz savu jautājumu?</h2>
       <p>Pastāstiet, kas jūs interesē, un palīdzēsim noskaidrot, kā EIVIS varētu atbilst jūsu iestādes vajadzībām.</p>
-      <Link href="/kontakti#contact-form">Sazināties ar mums <ArrowRight size={16} aria-hidden="true" /></Link>
+      <Link scroll={false} href="/kontakti#contact-form">Sazināties ar mums <ArrowRight size={16} aria-hidden="true" /></Link>
     </section>
     <section className="product-cta faq-cta" aria-labelledby="faq-cta-title">
       <h2 id="faq-cta-title">Jūsu iestādei ir savas vajadzības. EIVIS pielāgojas tām.</h2>
       <p>Katras iestādes darba procesi ir atšķirīgi. Pārrunāsim, kā EIVIS var palīdzēt organizēt tieši jums nepieciešamo.</p>
-      <Link href="/kontakti#contact-form" className="pill-button pill-button--secondary">Pārrunāt savas vajadzības</Link>
+      <Link scroll={false} href="/kontakti#contact-form" className="pill-button pill-button--secondary">Pārrunāt savas vajadzības</Link>
     </section>
   </main>;
 }

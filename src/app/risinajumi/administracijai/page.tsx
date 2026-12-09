@@ -22,7 +22,7 @@ export default function Page() {
       <section className="product-cta administration-cta" aria-labelledby="administration-cta-title">
         <h2 id="administration-cta-title">Sakārtosim jūsu iestādes administratīvo ikdienu.</h2>
         <p>Pārrunāsim, kā organizēt iestādes iestatījumus, pieteikumus, dokumentus un akadēmiskos datus atbilstoši jūsu darba procesiem.</p>
-        <Link href="/kontakti#contact-form" className="pill-button pill-button--primary">Pieteikt EIVIS demonstrāciju</Link>
+        <Link scroll={false} href="/kontakti#contact-form" className="pill-button pill-button--primary">Pieteikt EIVIS demonstrāciju</Link>
       </section>
     </main>
   );

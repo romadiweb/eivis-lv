@@ -51,7 +51,7 @@
   align-items: center;
   min-height: 44px;
   padding: 0 20px;
-  border-radius: 8px;
+  border-radius: 999px;
   font-size: 14px;
   font-weight: 600;
 }
@@ -190,3 +190,5 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.contact-page__form-section:focus { outline: none; }

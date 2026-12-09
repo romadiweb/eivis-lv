@@ -44,7 +44,7 @@ export function HomeCta() {
     <section className="home-cta__section" aria-labelledby="home-cta-title">
       <div ref={panel} className="home-cta__panel">
         <h2 id="home-cta-title">Viena platforma<br />visai iestādei</h2>
-        <Link ref={action} className="home-cta__action" href="/kontakti">
+        <Link scroll={false} ref={action} className="home-cta__action" href="/kontakti#contact-form">
           Pieteikt demonstrāciju <ArrowRight size={16} aria-hidden="true" />
         </Link>
       </div>

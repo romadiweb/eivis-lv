@@ -84,12 +84,12 @@ export function PageShell({ content, contentKey, children, heroMedia }: PageShel
             <p>{content.description}</p>
             {showAction ? (
               <div className="secondary-hero__actions">
-                <Link href="/kontakti" className="pill-button pill-button--primary">
+                <Link scroll={false} href="/kontakti#contact-form" className="pill-button pill-button--primary">
                   Pieteikt demonstrāciju
                   <ArrowRight size={15} aria-hidden="true" />
                 </Link>
                 {isOverview && (
-                  <Link href="/kontakti#contact-form" className="pill-button pill-button--secondary">
+                  <Link scroll={false} href="/kontakti#contact-form" className="pill-button pill-button--secondary">
                     Sazināties ar komandu
                   </Link>
                 )}

@@ -31,7 +31,7 @@ export function IntegrationOperations() {
         </div>
         <div className="integration-operations__footer">
           <p>Jūsu sistēmas. Vienota informācijas aprite.</p>
-          <Link href="/kontakti#contact-form">Pārrunāt integrāciju <ArrowUpRight size={14} aria-hidden="true" /></Link>
+          <Link scroll={false} href="/kontakti#contact-form">Pārrunāt integrāciju <ArrowUpRight size={14} aria-hidden="true" /></Link>
         </div>
       </div>
       <div className="integration-operations__visual">

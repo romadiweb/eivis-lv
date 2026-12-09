@@ -34,7 +34,7 @@ export default function StudentsSolutionPage() {
         <h1>Studiju ikdiena bez liekas meklēšanas.</h1>
         <p className="student-hero__description">Grafiks, kursi, vērtējumi, mājasdarbi, konsultācijas un studiju progress — studentam pārskatāmā darba vidē, kur svarīgākā informācija ir viegli atrodama.</p>
         <div className="student-hero__actions">
-          <Link className="pill-button pill-button--primary" href="/kontakti#contact-form">Pieteikt demonstrāciju</Link>
+          <Link scroll={false} className="pill-button pill-button--primary" href="/kontakti#contact-form">Pieteikt demonstrāciju</Link>
           <a className="pill-button pill-button--secondary" href="#studenta-iespejas">Iepazīt studenta iespējas</a>
         </div>
         <StudentHomeVisual />
@@ -64,7 +64,7 @@ export default function StudentsSolutionPage() {
         <p className="student-eyebrow">EIVIS studentiem</p>
         <h2 id="student-cta-title">Labāka studiju pieredze sākas ar skaidrību.</h2>
         <p>Uzziniet, kā EIVIS var apvienot studentu grafikus, studiju informāciju, vērtējumus, konsultācijas un citus ikdienas procesus jūsu iestādes vajadzībām pielāgotā darba vidē.</p>
-        <Link className="pill-button pill-button--primary" href="/kontakti#contact-form">Pārrunāt savas vajadzības</Link>
+        <Link scroll={false} className="pill-button pill-button--primary" href="/kontakti#contact-form">Pārrunāt savas vajadzības</Link>
       </section>
     </main>
   );

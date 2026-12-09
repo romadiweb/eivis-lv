@@ -30,7 +30,7 @@ export function DocumentSyncSection() {
         </div>
         <div className="integration-operations__footer">
           <p>Mazāk manuāla darba. Vairāk laika svarīgajam.</p>
-          <Link href="/kontakti#contact-form">Pārrunāt iespējas <ArrowUpRight size={14} aria-hidden="true" /></Link>
+          <Link scroll={false} href="/kontakti#contact-form">Pārrunāt iespējas <ArrowUpRight size={14} aria-hidden="true" /></Link>
         </div>
       </div>
       <DocumentSyncPreview />

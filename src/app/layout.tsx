@@ -1,3 +1,4 @@
+import { PrivacyControls } from "@/components/privacy/privacy-controls";
 import type { Metadata } from "next";
 import { Geist, Geist_Mono, JetBrains_Mono } from "next/font/google";
 import { SiteFooter } from "@/components/site-footer";
@@ -33,6 +34,11 @@ const secondary = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Eivis",
   description: "A clean starting canvas for Eivis.",
+  manifest: "/site.webmanifest",
+  icons: {
+    icon: [{ url: "/favicon-96x96.png", type: "image/png", sizes: "96x96" }],
+    apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
+  },
 };
 
 export default function RootLayout({ children }: LayoutProps<"/">) {
@@ -46,6 +52,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
         {children}
         <SiteFooter />
         <ScrollToTop />
+        <PrivacyControls />
       </body>
     </html>
   );

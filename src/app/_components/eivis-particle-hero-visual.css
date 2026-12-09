@@ -1,0 +1,46 @@
+.home-hero__stage { position: relative; isolation: isolate; container-type: inline-size; }
+.home-hero__lead, .home-hero__detail { position: relative; z-index: 1; }
+.eivis-particle-visual {
+  width: min(100%, 470px);
+  aspect-ratio: 1;
+  justify-self: center;
+  display: grid;
+  place-items: center;
+  pointer-events: none;
+  user-select: none;
+}
+.eivis-particle-canvas {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.eivis-logo-tile {
+  position: relative;
+  z-index: 2;
+  width: clamp(110px, 12.8955cqw, 150px);
+  aspect-ratio: 1;
+  display: grid;
+  place-items: center;
+  border: 1px solid #e1e3e5;
+  border-radius: 24%;
+  background: #fff;
+  box-shadow: 0 12px 28px -17px rgba(34, 43, 57, .22), 0 3px 7px -4px rgba(34, 43, 57, .15);
+  pointer-events: auto;
+  transition: transform 420ms cubic-bezier(.22,1,.36,1), box-shadow 420ms ease;
+}
+.eivis-logo-tile img { width: 62%; height: auto; }
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .eivis-logo-tile:hover {
+    transform: scale(1.045);
+    box-shadow: 0 16px 32px -17px rgba(34,43,57,.29), 0 4px 9px -4px rgba(34,43,57,.18);
+  }
+}
+@media (max-width: 760px) {
+  .eivis-particle-visual { order: 3; width: min(100%, 430px); aspect-ratio: .86; margin: 8px auto 0; }
+  .eivis-particle-canvas { top: auto; left: 50%; width: min(100%, 430px); height: auto; aspect-ratio: .86; transform: translateX(-50%); }
+  .eivis-logo-tile { width: 110px; }
+}
+@media (prefers-reduced-motion: reduce) { .eivis-logo-tile { transition: none; } }

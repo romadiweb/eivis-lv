@@ -16,7 +16,7 @@ export function SecurityHero() {
             <h1 id="security-hero-title">Drošība, kas pielāgojas jūsu iestādei.</h1>
             <p className="security-hero__description">Pārvaldiet lietotāju lomas, piekļuves tiesības un informācijas pieejamību atbilstoši savas iestādes struktūrai. EIVIS ļauj veidot individuālu piekļuves modeli, kur katram lietotājam pieejams viņa darbam nepieciešamais.</p>
             <div className="security-hero__actions">
-              <Link className="pill-button security-hero__primary" href="/kontakti#contact-form">Pārrunāt drošības vajadzības</Link>
+              <Link scroll={false} className="pill-button security-hero__primary" href="/kontakti#contact-form">Pārrunāt drošības vajadzības</Link>
               <Link className="pill-button security-hero__secondary" href="#security-details">Apskatīt iespējas</Link>
             </div>
           </div>

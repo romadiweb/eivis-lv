@@ -84,7 +84,7 @@
 
 .site-footer__nav {
   display: grid;
-  grid-template-columns: repeat(5, minmax(120px, 1fr));
+  grid-template-columns: repeat(3, minmax(120px, 1fr));
   gap: 42px;
 }
 
@@ -240,3 +240,6 @@
     flex-wrap: wrap;
   }
 }
+
+.site-footer__email { font-size: 14px; color: var(--muted); }
+.site-footer__email:hover { color: var(--foreground); }

@@ -1,8 +1,6 @@
-import { ArrowRight, Building2, ChevronRight, FileText, GraduationCap, MessagesSquare, Wallet } from "lucide-react";
-import Image, { type StaticImageData } from "next/image";
+import { ArrowRight, Building2, FileText, GraduationCap, MessagesSquare, Wallet } from "lucide-react";
 import Link from "next/link";
-import type { ReactNode } from "react";
-import admissionsImage from "../../../public/eivis-admissions-workflow.png";
+import { EivisWorkflowShowcase } from "./eivis-workflow-showcase";
 import { PlatformSteps } from "./platform-steps";
 import { IntegrationsCard } from "./integrations-card";
 import { AnalyticsCard, UpdateCard, WorkflowCard } from "./update-card";
@@ -11,30 +9,6 @@ import { MetallicLogo } from "./metallic-logo";
 import { DeviceFeatureCard } from "./device-feature-card";
 import { EivisMultiDeviceShowcase } from "./eivis-multi-device-showcase";
 import { EivisMobileBentoVisual } from "./eivis-mobile-bento-visual";
-
-function WideFeatureCard({ title, description, href, label, image, alt }: {
-  title: ReactNode;
-  description: string;
-  href: string;
-  label: string;
-  image: StaticImageData;
-  alt: string;
-}) {
-  return (
-    <article className="home-feature-layout__block home-feature-layout__wide home-feature-layout__wide-feature">
-      <h2>{title}</h2>
-      <p>{description}</p>
-      <Link href={href} className="update-card__link">
-        {label} <ChevronRight size={16} aria-hidden="true" />
-      </Link>
-      <Image
-        src={image}
-        alt={alt}
-        sizes="(max-width: 600px) 92vw, (max-width: 1328px) 85vw, 1200px"
-      />
-    </article>
-  );
-}
 
 export function HomeFeatureLayout() {
   return (
@@ -76,14 +50,7 @@ export function HomeFeatureLayout() {
           <WorkflowCard />
           <AnalyticsCard />
         </div>
-        <WideFeatureCard
-          title={<>Viena darbība.<br />Vairāki procesi.</>}
-          description="No pirmā pieteikuma līdz ikdienas pārvaldībai — EIVIS savieno procesus un ļauj izmantot informāciju tur, kur tā nepieciešama."
-          href="/produkts/eivis-iespejas"
-          label="Iepazīt iespējas"
-          image={admissionsImage}
-          alt="EIVIS studenta uzņemšanas darbplūsma no pieteikuma līdz studenta ierakstam"
-        />
+        <EivisWorkflowShowcase />
       </div>
     </div>
   );
