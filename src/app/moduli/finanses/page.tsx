@@ -1,5 +1,31 @@
-import { ModulePage } from "../_components/section-page";
-
-export default function Page() {
-  return <ModulePage contentKey="moduli/finanses" />;
+import type { Metadata } from "next";
+import Link from "next/link";
+import { Banknote, ClipboardList, FileText, Layers, Package } from "lucide-react";
+import { FinanceCapabilityPreview, FinancesEditorialVisual, FinancesHeroVisual } from "./_components/finances-visuals";
+import "../../produkts/_components/product-presentation.css";
+import "./finances.css";
+export const metadata: Metadata = {
+  title: "EIVIS Finanses | Studiju maksājumu un finanšu procesu pārvaldība",
+  description: "EIVIS finanšu modulis palīdz organizēt maksājuma vienības, studiju līgumu maksājumu veidnes, studiju maksu bilanci, labošanas maksājumus un MTL pirkumu apmaksu.",
+};
+const features = [
+  { kind: "balance" as const, label: "Studiju maksu bilance", title: "Studiju maksas informācija vienuviet.", description: "Studiju maksu bilances sadaļa nodrošina pārskatāmu darba vidi ar studiju maksājumiem saistītās informācijas apskatei un administrēšanai.", details: [["Studiju maksu bilance", "Informācija par studiju maksājumiem atbilstoši iestādes uzskaitei."]] },
+  { kind: "structure" as const, label: "Maksājumu organizēšana", title: "Maksājumu struktūra, kas atbilst iestādes darbam.", description: "Maksājuma vienības un studiju līgumu maksājumu veidnes palīdz uzturēt iestādes vajadzībām atbilstošu maksājumu informācijas struktūru.", details: [["Maksājuma vienības", "Atbilstošu maksājumu pozīciju organizēšana."], ["Studiju līgumu maksājumu veidnes", "Ar studiju līgumiem saistītās maksājumu informācijas sagatavošanas pamats."]] },
+  { kind: "workflows" as const, label: "Saistītie maksājumi", title: "Ar mācību procesu un iegādi saistītie maksājumi.", description: "EIVIS ietver arī finanšu darba plūsmas konkrētām iestādes vajadzībām, piemēram, mācību darbu labošanas maksājumiem un MTL pirkumu apmaksai.", details: [["Labošanas maksājumi", "Ar mācību darbu labošanu saistītie maksājumi atbilstoši iestādes noteikumiem un konfigurācijai."], ["MTL pirkumu apmaksa", "Ar materiāltehnisko līdzekļu pirkumiem saistītās apmaksas informācijas administrēšana."]] },
+];
+const capabilities = [
+  { icon: Layers, title: "Maksājuma vienības", description: "Maksājumu pozīciju struktūra iestādes finanšu procesiem." },
+  { icon: FileText, title: "Studiju līgumu maksājumu veidnes", description: "Ar studiju līgumiem saistītās maksājumu informācijas organizēšana." },
+  { icon: Banknote, title: "Studiju maksu bilance", description: "Pārskatāma ar studiju maksu saistītā bilances informācija." },
+  { icon: ClipboardList, title: "Labošanas maksājumi", description: "Ar mācību darbu labošanu saistīto maksājumu administrēšana." },
+  { icon: Package, title: "MTL pirkumu apmaksa", description: "Ar MTL pirkumiem saistītās apmaksas informācijas pārvaldība." },
+];
+export default function FinancesModulePage() {
+  return <main className="finances-page">
+    <header className="finances-hero"><span className="finances-eyebrow finances-hero__label">Moduļi / Finanses</span><h1>Finanšu procesi.<br />Vienotā pārvaldībā.</h1><p>Studiju maksas bilance, maksājumu vienības un ar iestādes procesiem saistītie maksājumi vienotā EIVIS darba vidē. Pārskatāma informācija ikdienas finanšu administrēšanai.</p><div className="finances-actions"><Link scroll={false} href="/kontakti#contact-form" className="pill-button pill-button--primary">Pieteikt demonstrāciju</Link><a href="#finansu-iespejas" className="pill-button pill-button--secondary">Iepazīt iespējas</a></div><FinancesHeroVisual /></header>
+    <section className="finances-features-section" id="finansu-iespejas" aria-labelledby="finances-features-title"><div className="finances-section-heading"><h2 id="finances-features-title">Finanšu procesi vienotā darba vidē.</h2><p>EIVIS palīdz organizēt ar studijām un iestādes ikdienas darbību saistīto maksājumu informāciju, sasaistot to ar atbilstošajiem administratīvajiem procesiem.</p></div><div className="finances-features">{features.map((feature, index) => <section className="finances-feature" data-reverse={index === 1} key={feature.kind} aria-labelledby={`finances-${feature.kind}-title`}><div className="finances-feature__copy"><span className="finances-eyebrow">{feature.label}</span><h3 id={`finances-${feature.kind}-title`}>{feature.title}</h3><p>{feature.description}</p><dl>{feature.details.map(([title, description]) => <div key={title}><dt>{title}</dt><dd>{description}</dd></div>)}</dl></div><FinancesEditorialVisual kind={feature.kind} /></section>)}</div></section>
+    <section className="finances-capabilities" aria-labelledby="finances-capabilities-title"><div className="finances-section-heading"><h2 id="finances-capabilities-title">Finansēm nepieciešamās iespējas.</h2><p>Atsevišķas funkcijas dažādiem maksājumu uzdevumiem — vienotā EIVIS darba vidē.</p></div><div className="finances-capabilities__grid">{capabilities.map(({ icon: Icon, title, description }, index) => <article key={title}><FinanceCapabilityPreview kind={index} /><div><Icon size={18} aria-hidden="true" /><h3>{title}</h3><p>{description}</p></div></article>)}</div></section>
+    <section className="finances-process" aria-labelledby="finances-process-title"><div className="finances-section-heading"><h2 id="finances-process-title">Maksājumu informācija saistībā ar iestādes procesiem.</h2><p>Finanšu darbības EIVIS vidē var būt saistītas ar studiju un administratīvajiem procesiem atbilstoši iestādes konfigurācijai.</p></div><div className="finances-process__stages">{[["Saistītais process", "Studiju līgums vai labošanas pieteikums."], ["Maksājuma informācija", "Maksājuma vienība vai maksājuma ieraksts."], ["Turpmākā apstrāde", "Informācija attiecīgajam administratīvajam darbam."]].map(([title, description]) => <div key={title}><i /><h3>{title}</h3><p>{description}</p></div>)}</div></section>
+    <section className="product-cta finances-final" aria-labelledby="finances-final-title"><h2 id="finances-final-title">Finanšu procesi, kas iederas jūsu iestādes darbā.</h2><p>Pārrunāsim jūsu iestādes maksājumu administrēšanas vajadzības un piemērotāko EIVIS risinājumu.</p><div className="finances-actions"><Link scroll={false} href="/kontakti#contact-form" className="pill-button pill-button--primary">Pieteikt demonstrāciju</Link><Link href="/produkts/parskats" className="pill-button pill-button--secondary">Iepazīt EIVIS</Link></div></section>
+  </main>;
 }

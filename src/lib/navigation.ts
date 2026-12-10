@@ -34,6 +34,16 @@ export const mainNavigation: NavGroup[] = [
     ],
   },
   {
+    title: "Moduļi",
+    href: "/moduli",
+    items: [
+      { title: "Dokumenti", href: "/moduli/dokumenti" },
+      { title: "Finanses", href: "/moduli/finanses" },
+      { title: "Saziņa un paziņojumi", href: "/moduli/sazina-un-pazinojumi" },
+      { title: "Kopmītnes un telpas", href: "/moduli/kopmitnes-un-telpas" },
+    ],
+  },
+  {
     title: "Resursi",
     href: "/resursi",
     items: [

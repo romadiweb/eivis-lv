@@ -4,8 +4,8 @@ import { PrivacyChoicesButton } from "@/components/privacy/privacy-controls";
 import { mainNavigation } from "@/lib/navigation";
 
 // Keep the footer focused on completed pages, independently of the main menu.
-const unfinishedPages = new Set(["/risinajumi/macibu-dalai", "/risinajumi/vecakiem"]);
-const footerGroups = ["Produkts", "Resursi", "Risinājumi"].map(title => {
+const unfinishedPages = new Set(["/risinajumi/vecakiem"]);
+const footerGroups = ["Produkts", "Risinājumi", "Moduļi", "Resursi"].map(title => {
   const group = mainNavigation.find(item => item.title === title)!;
   return { title: group.title, items: group.items!.filter(item => !unfinishedPages.has(item.href)) };
 });
