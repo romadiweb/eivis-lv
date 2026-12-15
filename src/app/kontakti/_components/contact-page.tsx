@@ -1,4 +1,5 @@
 import { ContactFormScroll } from "./contact-form-scroll";
+import { ContactForm } from "./contact-form";
 import Image from "next/image";
 import { pageContent } from "@/lib/page-content";
 import paperPlane from "../../../../public/contact-paper-plane.png";
@@ -21,15 +22,15 @@ export function ContactPage() {
         </div>
       </section>
       <section tabIndex={-1} id="contact-form" className="contact-page__form-section" aria-labelledby="contact-form-title">
-        <form className="contact-page__form" aria-labelledby="contact-form-title">
+        <ContactForm>
           <h2 id="contact-form-title">Par ko vēlaties sazināties?</h2>
           <label className="contact-page__full-field">
             Saziņas tēma
             <select name="topic" defaultValue="" required>
               <option value="" disabled>Izvēlieties tēmu</option>
-              <option value="demo">Demonstrācija</option>
-              <option value="platform">Jautājums par EIVIS</option>
-              <option value="other">Cits jautājums</option>
+              <option value="Demonstrācija">Demonstrācija</option>
+              <option value="Jautājums par EIVIS">Jautājums par EIVIS</option>
+              <option value="Cits jautājums">Cits jautājums</option>
             </select>
           </label>
           <label>Vārds<input name="firstName" autoComplete="given-name" required /></label>
@@ -40,9 +41,7 @@ export function ContactPage() {
             Ziņojums
             <textarea name="message" rows={5} required />
           </label>
-          <button type="submit" className="contact-page__primary" disabled>Nosūtīt pieprasījumu</button>
-          <p className="contact-page__full-field contact-page__form-note">Pieprasījumu nosūtīšana pašlaik nav pieejama.</p>
-        </form>
+        </ContactForm>
       </section>
       <section className="contact-page__next" aria-labelledby="contact-next-title">
         <h2 id="contact-next-title">Kas notiek tālāk?</h2>

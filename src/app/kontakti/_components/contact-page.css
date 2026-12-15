@@ -192,3 +192,9 @@
 }
 
 .contact-page__form-section:focus { outline: none; }
+.contact-page__form-note a, .contact-page__form-status a { text-decoration: underline; text-underline-offset: 3px; }
+.contact-page__form-status { font-size: 14px; line-height: 1.6; }
+.contact-page__form-status:empty { display: none; }
+.contact-page__form-status[data-status="success"] { color: #176450; }
+.contact-page__form-status[data-status="error"] { color: #a12622; }
+.contact-page__form :is(input, select, textarea, button, a):focus-visible { outline: 2px solid #3777db; outline-offset: 3px; }
